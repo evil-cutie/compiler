@@ -1,4 +1,4 @@
-This is a compiler for Quad programming language. After successful compilation you should see a .qud file with three address code.
+This is a compiler for CPL (Computer Programming Language). It compiles CPL to a three address code language QUAD. After a successful compilation of CPL program file (in this example input.ou) you should see a .qud file.
 To run the project use:
 
 bison -d parser.y
